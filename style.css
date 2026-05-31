@@ -1,0 +1,104 @@
+*{margin:0;
+padding:0;
+box-sizing:border-box
+font-family:Arial,sans-serif}
+body{min-height:100vh;}
+header
+{background:#333;
+color:white;
+display:flex;
+justify-content: space-between;
+align-items: center;
+padding:20px 50px;}
+.logo
+{font-size: 24px;
+font-weight:bold;
+}
+nav a{color:white;
+text-decoration: none;}
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align:center;
+    height:80vh;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+}
+.hero-content h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+.hero-content p{
+    font-size:1.2rem;
+    margin-bottom:20px;
+}
+button{
+    padding:12px 25px;
+    border:none;
+    background:#222;
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.social-links{
+    margin-top:10px;
+}
+
+.social-links a{
+    color:aqua;
+    margin:0 10px;
+    text-decoration:none;
+}
+
+/* Responsive Design */
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-content h1{
+        font-size:2rem;
+    }
+
+    .hero-content p{
+        font-size:1rem;
+    }
+
+}
+
+#noBtn{
+    position:relative;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

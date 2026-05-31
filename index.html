@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>"RESPONSIVE STYLE SHEET"</title>
+<link rel="stylesheet" href="style.css">
+<script>
+    function showPopup() {
+        let result = confirm("Do you want to continue?");
+    
+        if (result) {
+            alert("You clicked YES!");
+        } else {
+            alert("You clicked NO!");
+        }
+    }
+    </script>
+
+</head> 
+<body>
+    <header>
+        <div class="logo">CHUCHU TECH</div>
+        <nav>
+            <ul>
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">ABOUT</a></li>
+                <li><a href="#">SERVICES</a></li>
+                <li><a href="#">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to My Landing page</h1>
+            <p>This is a simple responsive landing page with basics of html and css ,in order to complete my first task in elevate labs i am doing it.
+                <h1>CHUCHU</h1>
+            </p>
+            <button onclick="showPopup()">Click Me</button>
+        </div>
+    </section>
+    <footer>
+        <p>CHUCHU TECH.ALL RIGHTS RESERVED.</p>
+        <div class="social-links">
+            <a href="#">"INSTAGRAM"</a>
+            <a href="#">"LINKEDIN"</a>
+            <a href="#">"GITHUB"</a>
+        </div>
+    </footer>
+</body>
+</html>
